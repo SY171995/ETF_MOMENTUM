@@ -1,231 +1,231 @@
 {
- "updated_at": "2026-11-23T03:00:53+00:00",
- "data_through": "2026-11-20",
+ "updated_at": "2026-12-01T03:00:55+00:00",
+ "data_through": "2026-11-27",
  "ranking": [
   {
    "symbol": "MAFANG",
-   "ret_12m": 0.256202,
-   "ret_3m": 0.059186,
-   "vol": 0.464316,
-   "turnover_cr": 22.189007,
+   "ret_12m": 0.412764,
+   "ret_3m": 0.141394,
+   "vol": 0.474276,
+   "turnover_cr": 23.896469,
    "liquid": true,
-   "close": 219.759995
-  },
-  {
-   "symbol": "PHARMABEES",
-   "ret_12m": 0.250753,
-   "ret_3m": 0.075444,
-   "vol": 0.159688,
-   "turnover_cr": 14.296241,
-   "liquid": true,
-   "close": 29.08
+   "close": 236.199997
   },
   {
    "symbol": "MON100",
-   "ret_12m": 0.243717,
-   "ret_3m": -0.111451,
-   "vol": 0.253035,
-   "turnover_cr": 27.366776,
+   "ret_12m": 0.315949,
+   "ret_3m": -0.065978,
+   "vol": 0.256134,
+   "turnover_cr": 29.078602,
    "liquid": true,
-   "close": 298.890015
+   "close": 307.339996
   },
   {
-   "symbol": "PSUBNKBEES",
-   "ret_12m": 0.190929,
-   "ret_3m": 0.147197,
-   "vol": 0.200079,
-   "turnover_cr": 19.236288,
+   "symbol": "PHARMABEES",
+   "ret_12m": 0.276203,
+   "ret_3m": 0.093083,
+   "vol": 0.159839,
+   "turnover_cr": 14.622635,
    "liquid": true,
-   "close": 110.279999
+   "close": 29.709999
   },
   {
    "symbol": "HEALTHY",
-   "ret_12m": 0.178947,
-   "ret_3m": 0.062871,
-   "vol": 0.165614,
-   "turnover_cr": 1.103737,
+   "ret_12m": 0.195154,
+   "ret_3m": 0.074161,
+   "vol": 0.163949,
+   "turnover_cr": 1.257098,
    "liquid": false,
-   "close": 17.92
+   "close": 18.25
   },
   {
    "symbol": "METALIETF",
-   "ret_12m": 0.159774,
-   "ret_3m": -0.054406,
-   "vol": 0.207326,
-   "turnover_cr": 8.944859,
+   "ret_12m": 0.149712,
+   "ret_3m": -0.10597,
+   "vol": 0.209592,
+   "turnover_cr": 8.417777,
    "liquid": true,
-   "close": 12.34
-  },
-  {
-   "symbol": "PVTBANIETF",
-   "ret_12m": 0.134812,
-   "ret_3m": 0.170236,
-   "vol": 0.201239,
-   "turnover_cr": 13.181854,
-   "liquid": true,
-   "close": 32.240002
-  },
-  {
-   "symbol": "BANKBEES",
-   "ret_12m": 0.11191,
-   "ret_3m": 0.128291,
-   "vol": 0.176499,
-   "turnover_cr": 45.28333,
-   "liquid": true,
-   "close": 669.369995
+   "close": 11.98
   },
   {
    "symbol": "MODEFENCE",
-   "ret_12m": 0.092236,
-   "ret_3m": -0.091709,
-   "vol": 0.189633,
-   "turnover_cr": 14.901308,
+   "ret_12m": 0.11977,
+   "ret_3m": -0.056607,
+   "vol": 0.194988,
+   "turnover_cr": 15.482199,
    "liquid": true,
-   "close": 98.050003
+   "close": 101.160004
   },
   {
-   "symbol": "AUTOBEES",
-   "ret_12m": 0.059923,
-   "ret_3m": -0.014043,
-   "vol": 0.216668,
-   "turnover_cr": 7.046447,
+   "symbol": "PSUBNKBEES",
+   "ret_12m": 0.1044,
+   "ret_3m": 0.101177,
+   "vol": 0.211634,
+   "turnover_cr": 21.281188,
    "liquid": true,
-   "close": 297.690002
+   "close": 105.68
   },
   {
-   "symbol": "JUNIORBEES",
-   "ret_12m": 0.05288,
-   "ret_3m": -0.01099,
-   "vol": 0.16167,
-   "turnover_cr": 28.310209,
+   "symbol": "PVTBANIETF",
+   "ret_12m": 0.09037,
+   "ret_3m": 0.124505,
+   "vol": 0.208192,
+   "turnover_cr": 14.877111,
    "liquid": true,
-   "close": 791.059998
+   "close": 31.25
   },
   {
-   "symbol": "LIQUIDCASE",
-   "ret_12m": 0.050921,
-   "ret_3m": 0.012897,
-   "vol": 0.000594,
-   "turnover_cr": 267.982564,
+   "symbol": "BANKBEES",
+   "ret_12m": 0.070183,
+   "ret_3m": 0.097753,
+   "vol": 0.181916,
+   "turnover_cr": 47.791513,
    "liquid": true,
-   "close": 117.019997
+   "close": 653.23999
   },
   {
    "symbol": "HDFCSML250",
-   "ret_12m": 0.042974,
-   "ret_3m": -0.027369,
-   "vol": 0.162525,
-   "turnover_cr": 30.892606,
+   "ret_12m": 0.052511,
+   "ret_3m": -0.030344,
+   "vol": 0.162162,
+   "turnover_cr": 31.285556,
    "liquid": true,
-   "close": 179.110001
+   "close": 179.589996
   },
   {
-   "symbol": "LTGILTBEES",
-   "ret_12m": 0.022291,
-   "ret_3m": -0.006664,
-   "vol": 0.039128,
-   "turnover_cr": 4.941543,
+   "symbol": "LIQUIDCASE",
+   "ret_12m": 0.051328,
+   "ret_3m": 0.013232,
+   "vol": 0.000689,
+   "turnover_cr": 274.632519,
    "liquid": true,
-   "close": 29.809999
+   "close": 117.160004
   },
   {
-   "symbol": "INFRAIETF",
-   "ret_12m": 0.008115,
-   "ret_3m": 0.039975,
-   "vol": 0.151153,
-   "turnover_cr": 3.924508,
+   "symbol": "JUNIORBEES",
+   "ret_12m": 0.049626,
+   "ret_3m": -0.021812,
+   "vol": 0.160008,
+   "turnover_cr": 28.657094,
    "liquid": true,
-   "close": 99.379997
-  },
-  {
-   "symbol": "NIFTYBEES",
-   "ret_12m": 0.006259,
-   "ret_3m": 0.071371,
-   "vol": 0.157999,
-   "turnover_cr": 222.107897,
-   "liquid": true,
-   "close": 294.220001
-  },
-  {
-   "symbol": "CONSUMBEES",
-   "ret_12m": 0.000582,
-   "ret_3m": 0.03013,
-   "vol": 0.168192,
-   "turnover_cr": 1.558596,
-   "liquid": false,
-   "close": 137.440002
+   "close": 786.599976
   },
   {
    "symbol": "MOREALTY",
-   "ret_12m": -0.0018,
-   "ret_3m": 0.053897,
-   "vol": 0.277268,
-   "turnover_cr": 6.779952,
+   "ret_12m": 0.038241,
+   "ret_3m": 0.047292,
+   "vol": 0.27768,
+   "turnover_cr": 8.05145,
    "liquid": true,
-   "close": 94.25
+   "close": 96.110001
   },
   {
-   "symbol": "CPSEETF",
-   "ret_12m": -0.01264,
-   "ret_3m": -0.018789,
-   "vol": 0.14568,
-   "turnover_cr": 8.520136,
+   "symbol": "AUTOBEES",
+   "ret_12m": 0.03715,
+   "ret_3m": -0.031192,
+   "vol": 0.218149,
+   "turnover_cr": 7.132947,
    "liquid": true,
-   "close": 91.389999
+   "close": 292.579987
+  },
+  {
+   "symbol": "LTGILTBEES",
+   "ret_12m": 0.018163,
+   "ret_3m": -0.010326,
+   "vol": 0.039153,
+   "turnover_cr": 5.06682,
+   "liquid": true,
+   "close": 29.709999
   },
   {
    "symbol": "GOLDBEES",
-   "ret_12m": -0.02999,
-   "ret_3m": -0.187068,
-   "vol": 0.222763,
-   "turnover_cr": 374.043745,
+   "ret_12m": 0.015162,
+   "ret_3m": -0.218406,
+   "vol": 0.225209,
+   "turnover_cr": 395.36042,
    "liquid": true,
-   "close": 102.209999
+   "close": 103.779999
+  },
+  {
+   "symbol": "NIFTYBEES",
+   "ret_12m": -0.008051,
+   "ret_3m": 0.05438,
+   "vol": 0.15834,
+   "turnover_cr": 235.589338,
+   "liquid": true,
+   "close": 292.0
+  },
+  {
+   "symbol": "CONSUMBEES",
+   "ret_12m": -0.01048,
+   "ret_3m": 0.019434,
+   "vol": 0.168279,
+   "turnover_cr": 1.75452,
+   "liquid": false,
+   "close": 136.910004
+  },
+  {
+   "symbol": "CPSEETF",
+   "ret_12m": -0.013325,
+   "ret_3m": -0.0209,
+   "vol": 0.144365,
+   "turnover_cr": 8.939803,
+   "liquid": true,
+   "close": 91.82
+  },
+  {
+   "symbol": "INFRAIETF",
+   "ret_12m": -0.013402,
+   "ret_3m": 0.012199,
+   "vol": 0.152654,
+   "turnover_cr": 3.656428,
+   "liquid": true,
+   "close": 97.910004
   },
   {
    "symbol": "SILVERBEES",
-   "ret_12m": -0.065631,
-   "ret_3m": -0.321813,
-   "vol": 0.331907,
-   "turnover_cr": 498.091887,
+   "ret_12m": -0.019087,
+   "ret_3m": -0.355939,
+   "vol": 0.333584,
+   "turnover_cr": 547.618703,
    "liquid": true,
-   "close": 146.779999
-  },
-  {
-   "symbol": "FMCGIETF",
-   "ret_12m": -0.118939,
-   "ret_3m": 0.021548,
-   "vol": 0.185779,
-   "turnover_cr": 8.617797,
-   "liquid": true,
-   "close": 52.150002
+   "close": 147.490005
   },
   {
    "symbol": "ITBEES",
-   "ret_12m": -0.136769,
-   "ret_3m": 0.034442,
-   "vol": 0.249302,
-   "turnover_cr": 47.181938,
+   "ret_12m": -0.102407,
+   "ret_3m": 0.077535,
+   "vol": 0.257381,
+   "turnover_cr": 49.199338,
    "liquid": true,
-   "close": 34.84
+   "close": 36.549999
+  },
+  {
+   "symbol": "FMCGIETF",
+   "ret_12m": -0.103041,
+   "ret_3m": 0.037717,
+   "vol": 0.185607,
+   "turnover_cr": 9.409723,
+   "liquid": true,
+   "close": 53.099998
   },
   {
    "symbol": "HNGSNGBEES",
-   "ret_12m": -0.204944,
-   "ret_3m": -0.116011,
-   "vol": 0.170193,
-   "turnover_cr": 3.653252,
+   "ret_12m": -0.11408,
+   "ret_3m": -0.04178,
+   "vol": 0.19858,
+   "turnover_cr": 3.725345,
    "liquid": true,
-   "close": 423.589996
+   "close": 452.279999
   },
   {
    "symbol": "MID150BEES",
    "ret_12m": null,
    "ret_3m": null,
-   "vol": 0.097961,
+   "vol": 0.084868,
    "turnover_cr": null,
    "liquid": false,
-   "close": 235.089996
+   "close": 234.949997
   }
  ],
  "sleeves": {
@@ -234,23 +234,23 @@
    "rank": "12m",
    "freq": "monthly",
    "targets": {
+    "PHARMABEES": 0.2822129303567097,
+    "MODEFENCE": 0.23134050311841287,
+    "METALIETF": 0.21522196679960767,
+    "MON100": 0.17611397449589705,
+    "MAFANG": 0.09511062522937286
+   },
+   "previous": {
     "PHARMABEES": 0.2972796812838855,
     "METALIETF": 0.2641613849016219,
     "MON100": 0.1797000972068686,
     "SILVERBEES": 0.1527193356757988,
     "MAFANG": 0.10613950093182534
    },
-   "previous": {
-    "METALIETF": 0.27126792223970664,
-    "GOLDBEES": 0.2560693929795192,
-    "MON100": 0.1682139961732148,
-    "SILVERBEES": 0.16314647310215166,
-    "MAFANG": 0.14130221550540767
-   },
-   "rebalanced_on": "2026-11-02",
-   "period": "2026-11",
+   "rebalanced_on": "2026-12-01",
+   "period": "2026-12",
    "late": false,
-   "next_rebalance": "2026-12-01"
+   "next_rebalance": "2027-01-01"
   },
   "B": {
    "name": "3-month momentum",
@@ -277,15 +277,15 @@
   }
  },
  "combined": {
-  "PHARMABEES": 0.25957585813858053,
-  "METALIETF": 0.13208069245081094,
+  "PHARMABEES": 0.25204248267499263,
+  "MODEFENCE": 0.11567025155920643,
   "NIFTYBEES": 0.11212216368374064,
+  "METALIETF": 0.10761098339980384,
   "BANKBEES": 0.10037008263481842,
-  "MON100": 0.0898500486034343,
   "PSUBNKBEES": 0.0885411405381975,
+  "MON100": 0.08805698724794853,
   "PVTBANIETF": 0.08803059564660567,
-  "SILVERBEES": 0.0763596678378994,
-  "MAFANG": 0.05306975046591267
+  "MAFANG": 0.04755531261468643
  },
  "history": [
   {
@@ -374,6 +374,17 @@
     "BANKBEES": 0.20074016526963684,
     "PSUBNKBEES": 0.177082281076395,
     "PVTBANIETF": 0.17606119129321135
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "sleeve": "A",
+   "targets": {
+    "PHARMABEES": 0.2822129303567097,
+    "MODEFENCE": 0.23134050311841287,
+    "METALIETF": 0.21522196679960767,
+    "MON100": 0.17611397449589705,
+    "MAFANG": 0.09511062522937286
    }
   }
  ]
